@@ -70,4 +70,4 @@
 | ![](images/led/blue.svg) 青が 1 回 / 2 回点滅 | ピアノのオクターブを上げた / 下げた |
 | ![](images/led/green.svg) 緑がゆっくり 3 回点滅 | 出荷時の設定に戻した |
 
-Scrl キーを押している間は、レイヤー1（Fn）が有効になるため LED が ![](images/led/blue.svg) 青になります。マウスレイヤーの Scrl の位置（スクロールのみ）は LED を変えません。
+Scrl キーを押している間は、Fn レイヤーが有効になるため LED が ![](images/led/blue.svg) 青になります。マウスレイヤーの Scrl の位置（スクロールのみ）は LED を変えません。
